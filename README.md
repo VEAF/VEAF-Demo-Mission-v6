@@ -236,6 +236,7 @@ Les unités au sol rouges servent de guetteurs : elles voient les avions et rela
 
 - Approchez Ochamchire par le sud-est, à basse altitude puis en montant : regardez quand votre RWR s'allume.
 - L'état de l'IADS rouge (sites, radars allumés) : F10 > Autre > SKYNET IADS COALITION: RED.
+- Le réseau rouge dessiné sur la carte (sites allumés ou éteints, quel radar couvre quel site) : F10 > Autre > SKYNET IADS COALITION: RED > Map - Show/hide, puis rouvrez la carte F10. Le dessin est visible des deux camps.
 - La vue des guetteurs est propre à chaque camp : F10 > Autre > VEAF > RÉSEAU DE GUETTEURS > Afficher la vue des guetteurs montre les guetteurs de VOTRE camp. Pour voir le réseau rouge, prenez le slot game master rouge de la mission de test (rouvrez la carte F10 après le clic).
 
 **Ce qu'on doit voir** : Le SA-6 n'émet pas tant que le réseau ne vous a pas détecté, puis s'allume ; le menu SKYNET IADS COALITION: RED montre quel site émet.
