@@ -186,6 +186,7 @@ Le réseau de défense aérienne rouge : un radar d'alerte, un SA-11 et un SA-15
 À faire :
 - Approchez Ochamchire par le sud-est, à basse altitude puis en montant : regardez quand votre RWR s'allume.
 - L'état de l'IADS rouge (sites, radars allumés) : F10 > Autre > SKYNET IADS COALITION: RED.
+- Le réseau rouge dessiné sur la carte (sites allumés ou éteints, quel radar couvre quel site) : F10 > Autre > SKYNET IADS COALITION: RED > Map - Show/hide, puis rouvrez la carte F10. Le dessin est visible des deux camps.
 - La vue des guetteurs est propre à chaque camp : F10 > Autre > VEAF > RÉSEAU DE GUETTEURS > Afficher la vue des guetteurs montre les guetteurs de VOTRE camp. Pour voir le réseau rouge, prenez le slot game master rouge de la mission de test (rouvrez la carte F10 après le clic).
 
 Ce qu'on doit voir : Le SA-6 n'émet pas tant que le réseau ne vous a pas détecté, puis s'allume ; le menu SKYNET IADS COALITION: RED montre quel site émet.]=],
@@ -196,6 +197,7 @@ The red air defence network: an early-warning radar, a permanent SA-11 and SA-15
 What to do :
 - Approach Ochamchire from the south-east, low then climbing: watch when your RWR lights up.
 - Red IADS status (sites, radars on): F10 > Other > SKYNET IADS COALITION: RED.
+- The red network drawn on the map (sites live or dark, which radar covers which site): F10 > Other > SKYNET IADS COALITION: RED > Map - Show/hide, then reopen the F10 map. Both sides see the drawing.
 - The spotter view belongs to each side: F10 > Other > VEAF > SPOTTER NETWORK > Show the spotter view shows YOUR side's spotters. To see the red network, take the red game master slot of the test mission (reopen the F10 map after clicking).
 
 What you should see : The SA-6 stays silent until the network has detected you, then lights up; the SKYNET IADS COALITION: RED menu shows which site is emitting.]=] } },

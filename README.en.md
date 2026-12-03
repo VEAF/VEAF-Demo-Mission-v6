@@ -236,6 +236,7 @@ Red ground units act as spotters: they see aircraft and relay the alert.
 
 - Approach Ochamchire from the south-east, low then climbing: watch when your RWR lights up.
 - Red IADS status (sites, radars on): F10 > Other > SKYNET IADS COALITION: RED.
+- The red network drawn on the map (sites live or dark, which radar covers which site): F10 > Other > SKYNET IADS COALITION: RED > Map - Show/hide, then reopen the F10 map. Both sides see the drawing.
 - The spotter view belongs to each side: F10 > Other > VEAF > SPOTTER NETWORK > Show the spotter view shows YOUR side's spotters. To see the red network, take the red game master slot of the test mission (reopen the F10 map after clicking).
 
 **What you should see**: The SA-6 stays silent until the network has detected you, then lights up; the SKYNET IADS COALITION: RED menu shows which site is emitting.
